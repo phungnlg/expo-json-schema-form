@@ -1,0 +1,45 @@
+{
+  "title": "Insurance Claim",
+  "version": "1.0.0",
+  "steps": [
+    {
+      "title": "Policyholder",
+      "fields": [
+        { "key": "fullName", "label": "Full name", "type": "text", "required": true },
+        { "key": "policyNumber", "label": "Policy number", "type": "text", "required": true },
+        { "key": "phone", "label": "Phone", "type": "text", "required": true }
+      ]
+    },
+    {
+      "title": "Incident",
+      "fields": [
+        {
+          "key": "incidentType",
+          "label": "Incident type",
+          "type": "radio",
+          "required": true,
+          "options": [
+            { "label": "Vehicle", "value": "vehicle" },
+            { "label": "Property", "value": "property" },
+            { "label": "Health", "value": "health" }
+          ]
+        },
+        { "key": "incidentDate", "label": "Incident date", "type": "date", "required": true },
+        { "key": "description", "label": "Description", "type": "textarea", "required": true },
+        { "key": "estimatedCost", "label": "Estimated cost (USD)", "type": "number" }
+      ]
+    },
+    {
+      "title": "Documents",
+      "fields": [
+        { "key": "photos", "label": "Incident photos", "type": "image" },
+        {
+          "key": "reports",
+          "label": "Police / medical report",
+          "type": "file",
+          "accept": ["application/pdf", "image/*"]
+        }
+      ]
+    }
+  ]
+}
